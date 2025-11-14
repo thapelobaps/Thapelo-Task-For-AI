@@ -1,5 +1,6 @@
 Thapelo Assignment
 Overview
+Im using Python 3.12.4
 
 This project analyzes house prices using Python. It includes data cleaning, EDA, feature engineering, and a Random Forest model to predict SalePrice.
 
