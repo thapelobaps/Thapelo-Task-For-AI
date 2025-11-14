@@ -1,29 +1,50 @@
 Thapelo Assignment
 Overview
-Im using Python 3.12.4
 
-This project analyzes house prices using Python. It includes data cleaning, EDA, feature engineering, and a Random Forest model to predict SalePrice.
+I am using Python 3.12.4.
+
+This project analyzes house prices using Python. It includes data cleaning, exploratory data analysis (EDA), feature engineering, and building a Random Forest model to predict SalePrice.
 
 Required Libraries
 
-Before running the script, install the following Python packages:
+Before running the script/notebook, install the following Python packages:
 
 pip install pandas numpy matplotlib seaborn scikit-learn
 
 Data Directory
-At the top of the script/notebook, you’ll see:
-IMPORTANT: Change only `data_dir` below to point to your dataset folder. Do NOT modify any other code.
-pdate data_dir to your local dataset folder
 
-The code automatically detects train.csv or a ZIP file, extracts if needed, and loads the dataset
+At the top of the script/notebook, you will see:
+
+IMPORTANT:
+Update only the data_dir value to point to your local dataset folder.
+Do not modify any other code.
+
+The code will automatically:
+
+Detect train.csv or a ZIP file
+
+Extract if necessary
+
+Load the dataset automatically
 
 Features & Outputs
-Handle missing values and duplicates
-Convert ordinal features to numeric
-Numerical & categorical statistics
-Correlation analysis and top features
-Random Forest model (RMSE, R²)
-Feature importance and cheapest vs most expensive house comparison
 
+The project performs the following:
+
+Handling of missing values and duplicates
+
+Conversion of ordinal features to numeric
+
+Numerical and categorical summary statistics
+
+Correlation analysis and identification of top features
+
+Random Forest model training and evaluation (RMSE, R²)
+
+Feature importance ranking
+
+Comparison between the cheapest and most expensive properties
+
+Author
 
 Thapelo Bapela
